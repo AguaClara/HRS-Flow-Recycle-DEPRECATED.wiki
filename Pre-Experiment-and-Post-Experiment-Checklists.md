@@ -15,3 +15,11 @@
   * Make sure to open valve on clay stock!!
 * Start dosing coagulant and begin experiment
   * Make sure to open valve on coagulant stock!! 
+
+**Post-Experiment Checklist**
+
+* Stop logging data in ProCoDa
+* Change operator selected state in ProCoDa to off
+* Turn off water pump and coagulant pump
+* Convert excel file from a .txt file to a .xlsx file
+* Upload excel file to the proper github issue
