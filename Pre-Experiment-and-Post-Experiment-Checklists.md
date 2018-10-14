@@ -3,15 +3,15 @@
 * Flush flocculator and sed tank 
   * Connect tubing from flocculator exit to the top of sed tank
 * Clean influent and effluent turbidimeters
- * Open turbidimeter bypass
- * Close entrance valve into turbidemeter
- * Close valve that pinches turbidimeter effluent tubing
+  * Open turbidimeter bypass
+  * Close entrance valve into turbidemeter
+  * Close valve that pinches turbidimeter effluent tubing
 * Make clay stock
- * Add a little bit of clay powder to the reservoir and fill with tap water
+  * Add a little bit of clay powder to the reservoir and fill with tap water
 * Make coagulant stock
- * Fill reservoir with 5 L of DI water
- * Use PACl Dosing python file to determine required PACl dose and add to reservoir
+  * Fill reservoir with 5 L of DI water
+  * Use PACl Dosing python file to determine required PACl dose and add to reservoir
 * Dose clay until influent stabilizes at 100 NTU
- * Make sure to open valve on clay stock!!
+  * Make sure to open valve on clay stock!!
 * Start dosing coagulant and begin experiment
- * Make sure to open valve on coagulant stock!! 
+  * Make sure to open valve on coagulant stock!! 
