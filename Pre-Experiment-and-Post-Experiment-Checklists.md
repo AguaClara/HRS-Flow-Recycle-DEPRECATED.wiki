@@ -23,6 +23,8 @@
   * Turn on coagulant pump (20 RPM)
   * Start logging data in ProCoDa
 
+
+
 **Post-Experiment Checklist**
 
 * Stop logging data in ProCoDa
