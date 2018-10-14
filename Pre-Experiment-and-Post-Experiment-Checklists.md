@@ -1,7 +1,7 @@
 **Pre-Experiment Checklist**
 
 * Flush flocculator and sed tank 
-** Connect tubing from flocculator exit to the top of sed tank
+* * Connect tubing from flocculator exit to the top of sed tank
 * Clean influent and effluent turbidimeters
 ** Open turbidimeter bypass
 ** Close entrance valve into turbidemeter
