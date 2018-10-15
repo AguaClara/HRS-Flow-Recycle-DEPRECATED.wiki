@@ -12,6 +12,7 @@
 * Make coagulant stock
   * Fill reservoir with 5 L of DI water
   * Use PACl Dosing python file to determine required PACl dose and add to reservoir
+* Open waste line valve if closed
 * Dose clay until influent stabilizes at 100 NTU
   * Open flocculator and sed tank bypass valve
   * Close the valve immediately before the bypass exit (behind the clay stock)
