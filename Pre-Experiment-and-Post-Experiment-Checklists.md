@@ -1,7 +1,7 @@
 **Pre-Experiment Checklist**
 
-* Flush flocculator and sed tank 
-  * Connect tubing from flocculator exit to the top of sed tank
+- [ ] Flush flocculator and sed tank 
+  - [ ] Connect tubing from flocculator exit to the top of sed tank
   * Turn on water pump and let run at ~70 RPM for a few minutes
 * Clean influent and effluent turbidimeters
   * Open turbidimeter bypass
