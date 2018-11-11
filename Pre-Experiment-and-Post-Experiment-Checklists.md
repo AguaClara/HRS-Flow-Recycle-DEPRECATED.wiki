@@ -1,6 +1,6 @@
 **Pre-Experiment Checklist**
 
-- [x] Flush flocculator and sed tank 
+- [] Flush flocculator and sed tank 
   - [ ] Connect tubing from flocculator exit to the top of sed tank
   - [ ] Open drainage valve and close valve leading back to unconnected flocculator tubing
   - [ ] Turn on water pump and let run at ~70 RPM for a few minutes, then turn off pump
