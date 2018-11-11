@@ -2,27 +2,31 @@
 
 - [ ] Flush flocculator and sed tank 
   - [ ] Connect tubing from flocculator exit to the top of sed tank
-  - [ ] Turn on water pump and let run at ~70 RPM for a few minutes
+  - [ ] Open drainage valve and close valve leading back to unconnected flocculator tubing
+  - [ ] Turn on water pump and let run at ~70 RPM for a few minutes, then turn off pump
 - [ ] Clean influent and effluent turbidimeters
-  - [ ] Open turbidimeter bypass
-  - [ ] Close entrance valve into turbidimeter
+  - [ ] Open turbidimeter bypass valve
+  - [ ] Close turbidimeter entrance valve
   - [ ] Close valve that pinches turbidimeter effluent tubing
+  - [ ] Carefully remove turbidmeter vial, making sure to keep the inside of the turbidimeter dry
+  - [ ] Clean and dry the vial with a kim wipe, then reattach it
 - [ ] Make clay stock
   - [ ] Add a little bit of clay powder to the reservoir and fill with tap water
 - [ ] Make coagulant stock
   - [ ] Fill reservoir with 5 L of DI water
-  - [ ] Use PACl Dosing python file to determine required PACl dose and add to reservoir
-- [ ] Open waste line valve if closed
+  - [ ] Use PACl Dosing python file to determine required PACl dose and add to reservoir (generally 12.3 mL)
+- [ ] Open waste line valve (if closed)
 - [ ] Dose clay until influent stabilizes at 100 NTU
   - [ ] Open flocculator and sed tank bypass valve
   - [ ] Close the valve immediately before the bypass exit (behind the clay stock)
   - [ ] close the valve leading into the flocculator
-  - [ ] Open valve on clay stock!!
-  - [ ] Change operator selected state in ProCoDa to on
+  - [ ] Open valve on clay stock
+  - [ ] Change operator selected state in ProCoDa to on (Process Operation)
 - [ ] Start dosing coagulant and begin experiment
-  - [ ] Open valve on coagulant stock!! 
+  - [ ] Wait for the influent to stabilize at 100 NTU
+  - [ ] Open valve on coagulant stock 
   - [ ] Turn on coagulant pump (20 RPM)
-  - [ ] Start logging data in ProCoDa
+  - [ ] Start logging data in ProCoDa (Configuration —> Log)
 
 
 
