@@ -16,13 +16,17 @@
 - [ ] Make coagulant stock
   - [ ] Fill reservoir with 5 L of DI water
   - [ ] Use PACl Dosing python file to determine required PACl dose and add to reservoir (generally 12.3 mL)
-- [ ] Open waste line valve (if closed)
+- [ ] Fill sed tank
+  - [ ] Open waste line valve (if closed)
+  - [ ] Turn back on water pump (okay to be at 70 RPM)
+  - [ ] Wait for influent and effluent turbidities to stabilize below 1 NTU
+  - [ ] Turn pater pump down to 28.3 NTU
 - [ ] Dose clay until influent stabilizes at 100 NTU
   - [ ] Open flocculator and sed tank bypass valve
   - [ ] Close the valve immediately before the bypass exit (behind the clay stock)
   - [ ] close the valve leading into the flocculator
   - [ ] Open valve on clay stock
-  - [ ] Change operator selected state in ProCoDa to on (Process Operation)
+  - [ ] Change operator selected state in ProCoDa to on
 - [ ] Start dosing coagulant and begin experiment
   - [ ] Wait for the influent to stabilize at 100 NTU
   - [ ] Open valve on coagulant stock 
